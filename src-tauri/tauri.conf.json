@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ReStyle",
+  "version": "0.1.0",
+  "identifier": "dev.restyle.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "title": "ReStyle", "width": 1200, "height": 840, "minWidth": 720, "minHeight": 520 }],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "nsis",
+    "publisher": "ReStyle",
+    "copyright": "Copyright (C) 2026 ReStyle",
+    "license": "GPL-3.0-only",
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "resources": {
+      "../LICENSE": "LICENSE.txt",
+      "../CREDITS.md": "CREDITS.md",
+      "../THIRD-PARTY-LICENSES.txt": "THIRD-PARTY-LICENSES.txt"
+    },
+    "windows": { "nsis": { "installerIcon": "icons/icon.ico" } }
+  }
+}

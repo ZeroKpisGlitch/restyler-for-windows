@@ -1,0 +1,104 @@
+[
+  {
+    "id": "windhawk", "name": "Windhawk", "category": "Taskbar and Start",
+    "summary": "A library of small mods that restyle the taskbar, Start menu and Explorer one piece at a time.",
+    "pricing": { "model": "free", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://github.com/ramensoftware/windhawk" },
+    "homepage": "https://windhawk.net/", "altersShell": true,
+    "install": { "source": "winget", "id": "RamenSoftware.Windhawk", "publisher": "Ramen Software", "urlPrefix": "https://github.com/ramensoftware/windhawk/releases/download/" }
+  },
+  {
+    "id": "explorerpatcher", "name": "ExplorerPatcher", "category": "Taskbar and Start",
+    "summary": "Brings back a Windows 10-style taskbar and Start menu on Windows 11.",
+    "pricing": { "model": "free", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://github.com/valinet/ExplorerPatcher" },
+    "homepage": "https://github.com/valinet/ExplorerPatcher", "slot": "taskbar", "altersShell": true,
+    "install": { "source": "winget", "id": "valinet.ExplorerPatcher", "publisher": "VALINET Solutions SRL", "urlPrefix": "https://github.com/valinet/ExplorerPatcher/releases/download/" }
+  },
+  {
+    "id": "startallback", "name": "StartAllBack", "category": "Taskbar and Start",
+    "summary": "Polished Windows 7 and 10 styles for the taskbar, Start menu and Explorer.",
+    "pricing": {
+      "model": "trial", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://www.startisback.com/#buy-tab",
+      "options": [{ "amount": 4.99, "currency": "USD", "period": "once", "note": "1 PC" }],
+      "note": "Trial length not confirmed: the developer's sites mention both 30 and 100 days"
+    },
+    "homepage": "https://www.startallback.com/", "slot": "taskbar", "altersShell": true,
+    "freeAlternatives": ["explorerpatcher", "windhawk"],
+    "install": { "source": "winget", "id": "StartIsBack.StartAllBack", "publisher": "startisback.com", "urlPrefix": "https://startisback.sfo3.cdn.digitaloceanspaces.com/" }
+  },
+  {
+    "id": "start11", "name": "Start11", "category": "Taskbar and Start",
+    "summary": "Redesigns the Start menu and taskbar from a proper settings app, with widgets and ready-made styles.",
+    "pricing": {
+      "model": "trial", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://www.stardock.com/products/start11/",
+      "options": [
+        { "amount": 10, "currency": "GBP", "period": "year", "note": "up to 5 PCs" },
+        { "amount": 20, "currency": "GBP", "period": "once", "note": "v3 only, up to 5 PCs" }
+      ],
+      "note": "Price shown to UK visitors; other regions may differ. Trial length not stated"
+    },
+    "homepage": "https://www.stardock.com/products/start11/", "slot": "taskbar", "altersShell": true,
+    "freeAlternatives": ["explorerpatcher", "windhawk"]
+  },
+  {
+    "id": "translucenttb", "name": "TranslucentTB", "category": "Taskbar and Start",
+    "summary": "Makes the taskbar clear, blurred or acrylic. That's all it does.",
+    "pricing": { "model": "free", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://github.com/TranslucentTB/TranslucentTB" },
+    "homepage": "https://github.com/TranslucentTB/TranslucentTB", "altersShell": true,
+    "install": { "source": "winget", "id": "CharlesMilette.TranslucentTB", "publisher": "Charles Milette", "urlPrefix": "https://github.com/TranslucentTB/TranslucentTB/releases/download/" }
+  },
+  {
+    "id": "seelen-ui", "name": "Seelen UI", "category": "Desktop",
+    "summary": "A whole desktop environment in one app: dock, toolbar, themes, wallpapers and window tiling.",
+    "pricing": { "model": "free", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://seelen.io/apps/seelen-ui" },
+    "homepage": "https://seelen.io/apps/seelen-ui", "slot": "taskbar", "altersShell": true,
+    "install": { "source": "winget", "id": "Seelen.SeelenUI", "publisher": "Seelen", "urlPrefix": "https://github.com/eythaann/Seelen-UI/releases/download/" }
+  },
+  {
+    "id": "rainmeter", "name": "Rainmeter", "category": "Desktop",
+    "summary": "Desktop widgets for clocks, system stats and music, with a large community skin collection.",
+    "pricing": { "model": "free", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://www.rainmeter.net/" },
+    "homepage": "https://www.rainmeter.net/",
+    "install": { "source": "winget", "id": "Rainmeter.Rainmeter", "publisher": "Rainmeter", "urlPrefix": "https://github.com/rainmeter/rainmeter/releases/download/" }
+  },
+  {
+    "id": "wallpaper-engine", "name": "Wallpaper Engine", "category": "Wallpaper",
+    "summary": "Animated and interactive wallpapers from a huge Steam Workshop library. Needs a Steam account.",
+    "pricing": {
+      "model": "paid", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://store.steampowered.com/app/431960/Wallpaper_Engine/",
+      "options": [{ "amount": 4.99, "currency": "USD", "period": "once" }],
+      "note": "Normal US price. It was on sale for US$3.99 when checked, ending 4 January"
+    },
+    "homepage": "https://store.steampowered.com/app/431960/Wallpaper_Engine/", "slot": "wallpaper",
+    "freeAlternatives": ["lively"]
+  },
+  {
+    "id": "lively", "name": "Lively Wallpaper", "category": "Wallpaper",
+    "summary": "Uses videos, GIFs or web pages as your wallpaper. Open source.",
+    "pricing": { "model": "free", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://github.com/rocksdanister/lively" },
+    "homepage": "https://github.com/rocksdanister/lively", "slot": "wallpaper",
+    "install": { "source": "winget", "id": "rocksdanister.LivelyWallpaper", "publisher": "rocksdanister", "urlPrefix": "https://github.com/rocksdanister/lively/releases/download/" }
+  },
+  {
+    "id": "powertoys", "name": "Microsoft PowerToys", "category": "Workflow",
+    "summary": "Microsoft's utility set, including custom window layouts and a keyboard launcher.",
+    "pricing": { "model": "free", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://learn.microsoft.com/windows/powertoys/" },
+    "homepage": "https://learn.microsoft.com/windows/powertoys/",
+    "install": { "source": "winget", "id": "Microsoft.PowerToys", "publisher": "Microsoft Corporation", "urlPrefix": "https://github.com/microsoft/PowerToys/releases/download/" }
+  },
+  {
+    "id": "raycast", "name": "Raycast", "category": "Workflow",
+    "summary": "A keyboard launcher with clipboard history, snippets and extensions.",
+    "pricing": {
+      "model": "freemium", "confirmed": true, "lastChecked": "2026-12-28", "source": "https://www.raycast.com/pricing",
+      "freeLacks": "AI, custom themes and clipboard history beyond 3 months",
+      "options": [
+        { "amount": 10, "currency": "USD", "period": "month" },
+        { "amount": 96, "currency": "USD", "period": "year", "note": "Pro" }
+      ],
+      "note": "The page shows \"$\" without naming the currency; US dollars assumed. Not every Pro feature is on Windows yet"
+    },
+    "homepage": "https://www.raycast.com/windows",
+    "freeAlternatives": ["powertoys"],
+    "install": { "source": "msstore", "id": "9PFXXSHC64H3", "publisher": "Raycast Technologies Ltd." }
+  }
+]
