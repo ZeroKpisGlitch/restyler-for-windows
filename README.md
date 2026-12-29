@@ -20,7 +20,7 @@ This is an early version. Please report problems on the Issues page.
 
 ## What has been tested
 
-Last updated 29 December 2026, on one Windows 11 Pro PC with Smart App Control off.
+Last updated 29 December 2026, on one Windows 11 Pro PC, with Smart App Control off unless stated.
 
 | Part | Status |
 | --- | --- |
@@ -30,6 +30,7 @@ Last updated 29 December 2026, on one Windows 11 Pro PC with Smart App Control o
 | Recognising an app that is installed | Run in the release app: it found Windhawk. The other apps weren't installed |
 | Whole interface, from the app list to a finished install, at four window sizes | Run in headless Edge with a **simulated** backend: 37 of 37 checks pass |
 | Installer (`ReStyleR_0.1.0_x64-setup.exe`) | Run silently on the same PC: installed for one user, 14 of 14 checks passed on the installed app, then uninstalled. An earlier build, under the old name ReStyle, was also installed and updated by hand. A PC without WebView2 is **not tested** |
+| Smart App Control | With it on, Windows blocked the unsigned app from opening |
 | Installing an app from ReStyleR | Run by hand once: Windhawk installed without problems. That was an earlier build; the install code is the same. The other apps are **not run** |
 | Creating a restore point | Run by hand once, before the Windhawk install, and it worked. Restoring from it, and the messages for System Protection being off or a recent restore point, are **not run for real** |
 | Opening websites and System Protection from the app | **Not run** |
@@ -83,6 +84,27 @@ $env:CARGO_ENCODED_RUSTFLAGS = "--remap-path-prefix=$env:USERPROFILE=~"
 - `src/native.ts`: calls to Rust.
 - `src-tauri/src/install.rs`: source check, installs and finding installed apps.
 - `src-tauri/src/restore.rs`: restore points.
+
+## Code signing policy
+
+ReStyleR isn't signed yet. We plan to apply to the SignPath Foundation, which signs open-source projects for free. If it accepts ReStyleR, this will apply to every signed release:
+
+> Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+- **Author, reviewer and approver:** [ZeroKpisGlitch](https://github.com/ZeroKpisGlitch), who maintains the project.
+- Changes from anyone else are reviewed before they are accepted.
+- Signed files are built only by [this repository's build workflow](.github/workflows/build.yml), on GitHub's computers, from the code published here.
+- The approver checks and approves each release by hand before it is signed.
+
+## Privacy
+
+ReStyleR has no accounts, adverts or tracking, and sends nothing to its developer. Your setup and theme are saved only on your PC.
+
+It uses these services, which have their own privacy terms:
+
+- **winget and the Microsoft Store:** ReStyleR asks winget which apps are installed each time it opens, and uses it to check and install the apps you choose. winget can contact Microsoft to do this, and the Store source is sent your PC's region. Installers are downloaded from each app's developer or from Microsoft.
+- **WebView2:** this Microsoft component displays the app's window, and setup downloads it from Microsoft if it's missing. See [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement).
+- **Websites:** links open in your browser only when you click them.
 
 ## Licence
 
