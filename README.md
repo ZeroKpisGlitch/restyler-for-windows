@@ -8,7 +8,7 @@ A Windows desktop app that brings customisation apps together. It shows what eac
 
 Download `ReStyleR_0.1.0_x64-setup.exe` from this repository's Releases page and run it. It needs 64-bit Windows, installs for your account only and doesn't ask for admin rights. If Microsoft's WebView2 is missing, setup downloads it.
 
-The installer isn't signed, so Windows may warn you about an unknown publisher, and Smart App Control may block it. Only run a copy downloaded from this repository. The release notes list its SHA-256 checksum, which you can compare with:
+The installer isn't signed, so Windows may warn you about an unknown publisher. **If Smart App Control is on, it can block ReStyleR from installing or opening.** That happened in our own testing. Please don't turn off Smart App Control just for this app: wait for a signed version. Only run a copy downloaded from this repository. The release notes list its SHA-256 checksum, which you can compare with:
 
 ```powershell
 Get-FileHash .\ReStyleR_0.1.0_x64-setup.exe
