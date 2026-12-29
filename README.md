@@ -1,20 +1,20 @@
-# ReStyle for Windows
+# ReStyleR for Windows
 
 A Windows desktop app that brings customisation apps together. It shows what each one costs before you choose it, suggests free alternatives, warns about clashes, and installs from official sources only.
 
-![ReStyle showing the Seelen UI page, with a warning that it clashes with ExplorerPatcher](docs/screenshot.png)
+![ReStyleR showing the Seelen UI page, with a warning that it clashes with ExplorerPatcher](docs/screenshot.png)
 
 ## Install
 
-Download `ReStyle_0.1.0_x64-setup.exe` from this repository's Releases page and run it. It needs 64-bit Windows, installs for your account only and doesn't ask for admin rights. If Microsoft's WebView2 is missing, setup downloads it.
+Download `ReStyleR_0.1.0_x64-setup.exe` from this repository's Releases page and run it. It needs 64-bit Windows, installs for your account only and doesn't ask for admin rights. If Microsoft's WebView2 is missing, setup downloads it.
 
 The installer isn't signed, so Windows may warn you about an unknown publisher, and Smart App Control may block it. Only run a copy downloaded from this repository. The release notes list its SHA-256 checksum, which you can compare with:
 
 ```powershell
-Get-FileHash .\ReStyle_0.1.0_x64-setup.exe
+Get-FileHash .\ReStyleR_0.1.0_x64-setup.exe
 ```
 
-Prices were read from each app's official page on the date shown in the app. Check the official page before you pay. ReStyle isn't affiliated with any of the apps it lists.
+Prices were read from each app's official page on the date shown in the app. Check the official page before you pay. ReStyleR isn't affiliated with any of the apps it lists.
 
 This is an early version. Please report problems on the Issues page.
 
@@ -29,8 +29,8 @@ Last updated 29 December 2026, on one Windows 11 Pro PC with Smart App Control o
 | Release app | Built and run: list, icons and screenshots, light and dark themes with the title bar, paid warning, clash warning, install dialog, refusing unknown apps |
 | Recognising an app that is installed | Run in the release app: it found Windhawk. The other apps weren't installed |
 | Whole interface, from the app list to a finished install, at four window sizes | Run in headless Edge with a **simulated** backend: 37 of 37 checks pass |
-| Installer (`ReStyle_0.1.0_x64-setup.exe`) | An earlier build was run silently on the same PC: installed for one user, opened from the Start menu shortcut, 14 of 14 checks passed on the installed app, then uninstalled. The current build was installed by hand over that older version and worked. A PC without WebView2 is **not tested** |
-| Installing an app from ReStyle | Run by hand once: Windhawk installed without problems. That was an earlier build; the install code is the same. The other apps are **not run** |
+| Installer (`ReStyleR_0.1.0_x64-setup.exe`) | Run silently on the same PC: installed for one user, 14 of 14 checks passed on the installed app, then uninstalled. An earlier build, under the old name ReStyle, was also installed and updated by hand. A PC without WebView2 is **not tested** |
+| Installing an app from ReStyleR | Run by hand once: Windhawk installed without problems. That was an earlier build; the install code is the same. The other apps are **not run** |
 | Creating a restore point | Run by hand once, before the Windhawk install, and it worked. Restoring from it, and the messages for System Protection being off or a recent restore point, are **not run for real** |
 | Opening websites and System Protection from the app | **Not run** |
 | Clash rules | Based on which part of Windows each app changes. The apps were **not** installed together to confirm |
@@ -86,7 +86,7 @@ $env:CARGO_ENCODED_RUSTFLAGS = "--remap-path-prefix=$env:USERPROFILE=~"
 
 ## Licence
 
-ReStyle is free software under the [GNU General Public License, version 3](LICENSE): anyone can use, change and share it, as long as they share their version's code under the same licence. Artwork from other apps is listed in [CREDITS.md](CREDITS.md), and the libraries inside ReStyle in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). All three are installed with the app.
+ReStyleR is free software under the [GNU General Public License, version 3](LICENSE): anyone can use, change and share it, as long as they share their version's code under the same licence. Artwork from other apps is listed in [CREDITS.md](CREDITS.md), and the libraries inside ReStyleR in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). All three are installed with the app.
 
 ## Adding an app
 

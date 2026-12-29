@@ -1,4 +1,4 @@
-// Writes THIRD-PARTY-LICENSES.txt: the licence of every library and font that ships inside ReStyle.
+// Writes THIRD-PARTY-LICENSES.txt: the licence of every library and font that ships inside ReStyleR.
 // Run `npm run licenses` after adding or updating a dependency. Needs `npm install` and one Rust build first.
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -33,7 +33,7 @@ const shipped = new Set(
 );
 const metadata = JSON.parse(cargo("metadata", "--format-version", "1", "--filter-platform", "x86_64-pc-windows-msvc"));
 for (const { name, version, license, repository, manifest_path } of metadata.packages) {
-  if (name === "restyle" || !shipped.has(`${name} ${version}`)) continue;
+  if (name === "restyler" || !shipped.has(`${name} ${version}`)) continue;
   packages.push({ name, version, license, url: repository, texts: textsFor(name, join(manifest_path, "..")) });
 }
 
@@ -55,8 +55,8 @@ const byText = new Map();
 for (const item of packages) for (const text of item.texts) byText.set(text, [...(byText.get(text) ?? []), `${item.name} ${item.version}`]);
 const rule = "=".repeat(80);
 writeFileSync(join(root, "THIRD-PARTY-LICENSES.txt"), [
-  "ReStyle includes the software and font below. Each belongs to its authors and keeps its own licence.",
-  "Artwork is listed in CREDITS.md. ReStyle's own licence is in LICENSE.",
+  "ReStyleR includes the software and font below. Each belongs to its authors and keeps its own licence.",
+  "Artwork is listed in CREDITS.md. ReStyleR's own licence is in LICENSE.",
   "",
   ...packages.map((item) => `${item.name} ${item.version}: ${item.license ?? "see text"}${item.url ? `, ${item.url}` : ""}${item.texts.length ? "" : " (no licence text in the package)"}`),
   ...[...byText].flatMap(([text, names]) => ["", rule, names.join(", "), rule, "", text]),

@@ -82,7 +82,7 @@ export function Detail({ app, setup, installed, clashes, alternatives, onToggle,
             {install ? (
               <p>{install.publisher}, through {install.source === "winget" ? "winget" : "the Microsoft Store"}.</p>
             ) : (
-              <p>The official website. ReStyle can't install it for you.</p>
+              <p>The official website. ReStyleR can't install it for you.</p>
             )}
             {app.altersShell && <p className="cost">It changes the taskbar or Explorer, so you'll be offered a restore point before installing.</p>}
           </section>

@@ -86,7 +86,7 @@ export default function App() {
   return (
     <div className="layout">
       <nav aria-label="Apps">
-        <h1><img src={logo} alt="" />ReStyle</h1>
+        <h1><img src={logo} alt="" />ReStyleR</h1>
         <div className="segments" role="group" aria-label="Cost">
           {costFilters.map(([value, label]) => (
             <button key={value} aria-pressed={cost === value} onClick={() => setCost(value)}>{label}</button>

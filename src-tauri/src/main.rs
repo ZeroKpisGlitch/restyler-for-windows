@@ -47,5 +47,5 @@ fn main() {
             open_system_protection
         ])
         .run(tauri::generate_context!())
-        .expect("failed to start ReStyle");
+        .expect("failed to start ReStyleR");
 }

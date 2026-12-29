@@ -1,5 +1,5 @@
-ReStyle includes the software and font below. Each belongs to its authors and keeps its own licence.
-Artwork is listed in CREDITS.md. ReStyle's own licence is in LICENSE.
+ReStyleR includes the software and font below. Each belongs to its authors and keeps its own licence.
+Artwork is listed in CREDITS.md. ReStyleR's own licence is in LICENSE.
 
 adler2 2.0.1: 0BSD OR MIT OR Apache-2.0, https://github.com/oyvindln/adler2
 aho-corasick 1.1.5: Unlicense OR MIT, https://github.com/BurntSushi/aho-corasick

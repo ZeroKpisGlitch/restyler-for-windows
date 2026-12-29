@@ -22,7 +22,7 @@ $ErrorActionPreference = 'Stop'
 function Get-Last { [int](Get-ComputerRestorePoint | Measure-Object -Property SequenceNumber -Maximum).Maximum }
 try {
     $before = Get-Last
-    Checkpoint-Computer -Description 'Before ReStyle changes' -RestorePointType MODIFY_SETTINGS -WarningVariable skipped -WarningAction SilentlyContinue
+    Checkpoint-Computer -Description 'Before ReStyleR changes' -RestorePointType MODIFY_SETTINGS -WarningVariable skipped -WarningAction SilentlyContinue
     if ((Get-Last) -gt $before) { exit 10 }
     if ($skipped) { exit 11 }
     exit 13

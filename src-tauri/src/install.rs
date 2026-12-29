@@ -104,7 +104,7 @@ fn installer_urls(text: &str) -> Vec<&str> {
 pub fn installed() -> Result<Vec<String>, String> {
     let _turn = LISTING.lock().unwrap_or_else(|e| e.into_inner());
     // `winget list` is a table that can cut IDs short; `export` writes them in full.
-    let file = std::env::temp_dir().join(format!("restyle-installed-{}.json", std::process::id()));
+    let file = std::env::temp_dir().join(format!("restyler-installed-{}.json", std::process::id()));
     let path = file.to_string_lossy().into_owned();
     let result = winget(&[
         "export",

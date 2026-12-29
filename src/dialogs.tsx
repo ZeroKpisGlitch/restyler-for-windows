@@ -196,7 +196,7 @@ export function InstallDialog({ app, alternatives, clashes, installed, onOpen, o
 
   return (
     <Modal title={`${install ? "Install" : "Get"} ${app.name}`} busy={busy !== null} onClose={onClose}>
-      {!install && <p>There's no official package ReStyle can install, so this opens the official website.</p>}
+      {!install && <p>There's no official package ReStyleR can install, so this opens the official website.</p>}
       {install?.source === "winget" && (
         <p>
           Installs with winget, from {install.publisher}'s own download address:{" "}
